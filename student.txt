@@ -1,0 +1,5 @@
+Git and Github practical 
+
+Name : Sneha Kedar
+
+I'm learning Git commands!
